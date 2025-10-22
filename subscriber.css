@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 15px;
+    width: 100%;
+}
+
+.blocks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 100px;
+}
+
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 250px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.block:hover {
+    transform: scale(1.1);
+    z-index: 1; 
+}
+
+.block__title {
+    font-weight: 800;
+    font-size: 24px;
+    border-bottom: 4px solid rgb(133, 0, 108);
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    padding-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.block__title.pro {
+    border-bottom: 4px solid rgb(206, 134, 1);
+}
+
+.block__title.std {
+    border-bottom: 4px solid rgb(0, 53, 168);
+}
+
+.block__title.base {
+    border-bottom: 4px solid rgb(0, 168, 67);
+}
+
+.block__content {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;   
+}
+
+.block__price {
+    font-weight: 800;
+    font-size: 32px;
+}
+
+.block__time {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.block__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.block__btn {
+    padding: 15px 25px;
+    border-radius: 8px;
+    background-color: blueviolet;
+    border: none;
+    color: #fff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.block__btn.pro {
+    background-color: rgb(206, 134, 1);
+}
+
+.block__btn.std {
+    background-color: rgb(0, 53, 168);
+}
+
+.block__btn.base {
+    background-color: rgb(0, 168, 67);
+}
